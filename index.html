@@ -16,6 +16,7 @@
       --muted: #6e6e73;
       --border: #e5e5ea;
       --accent: #b45309;
+      --heirloom: #7c2d12;
       --pill-bg: #efede8;
       --pill-active-text: #ffffff;
     }
@@ -27,6 +28,7 @@
         --muted: #a1a1a6;
         --border: #2c2c2e;
         --accent: #f59e0b;
+        --heirloom: #fdba74;
         --pill-bg: #2c2c2e;
         --pill-active-text: #121212;
       }
@@ -131,6 +133,9 @@
     .recipe-card--external {
       border-style: dashed;
     }
+    .recipe-card--grandma {
+      border-left: 4px solid var(--heirloom);
+    }
     .recipe-title {
       font-size: 1.08rem;
       font-weight: 600;
@@ -141,16 +146,22 @@
       justify-content: space-between;
       gap: 8px;
     }
-    .external-tag {
+    .badge {
       font-size: 0.72rem;
       font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.05em;
-      color: var(--accent);
-      background: var(--pill-bg);
       padding: 2px 8px;
       border-radius: 999px;
       flex-shrink: 0;
+    }
+    .external-tag {
+      color: var(--accent);
+      background: var(--pill-bg);
+    }
+    .grandma-tag {
+      color: var(--heirloom);
+      background: var(--pill-bg);
     }
     .recipe-meta {
       margin: 0;
@@ -184,6 +195,7 @@
       >
       <div class="filters" role="group" aria-label="Filter by meal type">
         <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-btn" type="button" data-filter="grandma" aria-pressed="false">Grandma</button>
         <button class="filter-btn" type="button" data-filter="breakfast" aria-pressed="false">Breakfast</button>
         <button class="filter-btn" type="button" data-filter="dinner" aria-pressed="false">Dinner</button>
         <button class="filter-btn" type="button" data-filter="sides" aria-pressed="false">Sides</button>
@@ -251,7 +263,7 @@
       >
         <div class="recipe-title">
           <span>Marry Me Chicken &#8599;</span>
-          <span class="external-tag">External</span>
+          <span class="badge external-tag">External</span>
         </div>
         <p class="recipe-meta">Dinner &bull; Links &bull; skinnytaste.com</p>
       </a>
@@ -266,7 +278,7 @@
       >
         <div class="recipe-title">
           <span>Homemade Hamburger Helper &#8599;</span>
-          <span class="external-tag">External</span>
+          <span class="badge external-tag">External</span>
         </div>
         <p class="recipe-meta">Dinner &bull; Links &bull; skinnytaste.com</p>
       </a>
@@ -281,7 +293,7 @@
       >
         <div class="recipe-title">
           <span>Baked Ziti with Sausage &#8599;</span>
-          <span class="external-tag">External</span>
+          <span class="badge external-tag">External</span>
         </div>
         <p class="recipe-meta">Dinner &bull; Links &bull; onceuponachef.com</p>
       </a>
@@ -296,7 +308,7 @@
       >
         <div class="recipe-title">
           <span>Turkey Meatball Stroganoff &#8599;</span>
-          <span class="external-tag">External</span>
+          <span class="badge external-tag">External</span>
         </div>
         <p class="recipe-meta">Dinner &bull; Links &bull; skinnytaste.com</p>
       </a>
