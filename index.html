@@ -119,10 +119,28 @@
       transform: translateY(-1px);
       border-color: var(--accent);
     }
+    .recipe-card--external {
+      border-style: dashed;
+    }
     .recipe-title {
       font-size: 1.15rem;
       font-weight: 600;
       margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .external-tag {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      background: var(--pill-bg);
+      padding: 2px 8px;
+      border-radius: 999px;
+      flex-shrink: 0;
     }
     .recipe-meta {
       margin: 0;
@@ -160,6 +178,7 @@
         <button class="filter-btn" type="button" data-filter="dinner" aria-pressed="false">Dinner</button>
         <button class="filter-btn" type="button" data-filter="sides" aria-pressed="false">Sides</button>
         <button class="filter-btn" type="button" data-filter="thanksgiving" aria-pressed="false">Thanksgiving</button>
+        <button class="filter-btn" type="button" data-filter="links" aria-pressed="false">Links</button>
       </div>
     </div>
 
@@ -210,6 +229,21 @@
       <a href="apple_sage_brown_butter_compound_butter.html" class="recipe-card" data-category="sides thanksgiving">
         <div class="recipe-title">Apple-Sage Brown Butter Compound Butter</div>
         <p class="recipe-meta">Sides &bull; Thanksgiving &bull; 1 cup butter</p>
+      </a>
+
+      <!-- EXTERNAL RECIPE: Marry Me Chicken -->
+      <a
+        href="https://www.skinnytaste.com/marry-me-chicken/#recipe"
+        class="recipe-card recipe-card--external"
+        data-category="dinner links"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <div class="recipe-title">
+          <span>Marry Me Chicken &#8599;</span>
+          <span class="external-tag">External</span>
+        </div>
+        <p class="recipe-meta">Dinner &bull; Links &bull; skinnytaste.com</p>
       </a>
     </main>
 
