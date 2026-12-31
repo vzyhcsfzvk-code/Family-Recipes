@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Layman Stew">
+  <title>Layman Stew — Schnitzer Family Recipes</title>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org/",
+    "@type": "Recipe",
+    "name": "Layman Stew",
+    "author": {
+      "@type": "Person",
+      "name": "Schnitzer Family"
+    },
+    "description": "A simple, comforting baked beef stew with onion soup mix, mushroom soup, and sliced mushrooms. Serve over noodles or fluffy white rice.",
+    "recipeCategory": "Dinner",
+    "recipeCuisine": "American",
+    "prepTime": "PT10M",
+    "cookTime": "PT3H",
+    "totalTime": "PT3H10M",
+    "recipeYield": "4-6 servings",
+    "recipeIngredient": [
+      "2 lbs chuck stew meat",
+      "1 package (1 1/2 oz.) dehydrated onion soup mix",
+      "1 can cream of mushroom soup, undiluted",
+      "1 can (8 oz.) sliced mushrooms with juice"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Mix all ingredients together in a casserole dish."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Cover and bake at 325°F for 3 hours."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Serve with noodles or fluffy white rice."
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8f7f4;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --border: #e5e5ea;
+      --accent: #b45309;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121212;
+        --card: #1c1c1e;
+        --text: #f5f5f7;
+        --muted: #a1a1a6;
+        --border: #2c2c2e;
+        --accent: #f59e0b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+    }
+    .eyebrow {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-size: 2rem;
+      margin: 0 0 12px;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      padding: 14px 0;
+      margin-bottom: 24px;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .meta strong {
+      color: var(--text);
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin: 24px 0 12px;
+    }
+    ul, ol {
+      padding-left: 22px;
+      margin: 0;
+    }
+    li {
+      margin-bottom: 10px;
+      font-size: 1.02rem;
+    }
+    .note {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <article class="container">
+    <div class="eyebrow">Schnitzer Family Recipes</div>
+    <h1>Layman Stew</h1>
+
+    <div class="meta">
+      <span><strong>Prep:</strong> 10 min</span>
+      <span><strong>Cook:</strong> 3 hrs (325°F)</span>
+      <span><strong>Servings:</strong> 4–6</span>
+    </div>
+
+    <h2>Ingredients</h2>
+    <ul>
+      <li>2 lbs chuck stew meat</li>
+      <li>1 package (1 1/2 oz.) dehydrated onion soup mix</li>
+      <li>1 can mushroom soup, undiluted</li>
+      <li>1 can (8 oz.) sliced mushrooms with juice</li>
+    </ul>
+
+    <h2>Directions</h2>
+    <ol>
+      <li>Mix all together and put in a casserole dish.</li>
+      <li>Bake 3 hours at 325°F, covered.</li>
+      <li>Serve with noodles or fluffy white rice.</li>
+    </ol>
+
+    <div class="note">
+      Schnitzer Family Kitchen • Baked Casserole
+    </div>
+  </article>
+</body>
+</html>
