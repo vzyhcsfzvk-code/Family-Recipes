@@ -164,32 +164,35 @@
     </div>
 
     <main class="recipe-list" id="recipeList">
-         <!-- RECIPE: Christmas Breakfast Casserole -->
-      <a href="christmas_breakfast_casserole.html" class="recipe-card" data-category="breakfast">
-        <div class="recipe-title">Christmas Breakfast Casserole</div>
-        <p class="recipe-meta">Breakfast • Overnight • 45 min @ 350°F</p>
-      </a>
       <!-- RECIPE: Lazyman Stew -->
       <a href="lazyman_stew.html" class="recipe-card" data-category="dinner">
         <div class="recipe-title">Lazyman Stew</div>
-        <p class="recipe-meta">Dinner • Slow Simmer • Family Classic</p>
+        <p class="recipe-meta">Dinner &bull; 3 hr @ 325&deg;F &bull; Serves 4&ndash;6</p>
       </a>
-            <!-- RECIPE: Grape Jelly Meatballs -->
+
+      <!-- RECIPE: Christmas Breakfast Casserole -->
+      <a href="christmas_breakfast_casserole.html" class="recipe-card" data-category="breakfast">
+        <div class="recipe-title">Christmas Breakfast Casserole</div>
+        <p class="recipe-meta">Breakfast &bull; Overnight &bull; 45 min @ 350&deg;F</p>
+      </a>
+
+      <!-- RECIPE: Grape Jelly Meatballs -->
       <a href="grape_jelly_meatballs.html" class="recipe-card" data-category="dinner">
         <div class="recipe-title">Grape Jelly Meatballs</div>
-        <p class="recipe-meta">Dinner • Crock-Pot • 3 hr High</p>
+        <p class="recipe-meta">Dinner &bull; Crock-Pot &bull; 3 hr High</p>
       </a>
+
       <!-- RECIPE: Turkey Meatloaf -->
       <a href="turkey_meatloaf.html" class="recipe-card" data-category="dinner">
         <div class="recipe-title">Turkey Meatloaf</div>
         <p class="recipe-meta">Dinner &bull; 55&ndash;60 min @ 350&deg;F &bull; 99% Lean</p>
       </a>
+
       <!-- RECIPE: Crunchy Macaroni and Cheese -->
       <a href="crunchy_macaroni_and_cheese.html" class="recipe-card" data-category="sides thanksgiving">
         <div class="recipe-title">Crunchy Macaroni and Cheese</div>
         <p class="recipe-meta">Sides &bull; Thanksgiving &bull; 21 min @ 400&deg;F</p>
       </a>
-
     </main>
 
     <p class="empty-state" id="emptyState">No matching recipes found.</p>
@@ -208,9 +211,9 @@
         let visibleCount = 0;
 
         cards.forEach((card) => {
-          const category = (card.dataset.category || '').toLowerCase();
+          const categories = (card.dataset.category || '').toLowerCase().split(/\s+/).filter(Boolean);
           const text = card.textContent.toLowerCase();
-          const matchesCategory = activeCategory === 'all' || category === activeCategory;
+          const matchesCategory = activeCategory === 'all' || categories.includes(activeCategory);
           const matchesQuery = !query || text.includes(query);
           const show = matchesCategory && matchesQuery;
 
